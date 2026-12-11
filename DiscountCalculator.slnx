@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DiscountCalculator/DiscountCalculator.csproj" />
+  <Project Path="HCL-Module8-Unit_Testing/HCL-Module8-Unit_Testing.csproj" />
+</Solution>
